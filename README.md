@@ -68,20 +68,46 @@ to available contact information.
 ## System Architecture
 
 ```mermaid
+---
+config:
+  htmlLabels: false
+---
 flowchart TD
-    A[Garment Image] --> B[Garment & Audience Detection]
-    B --> C[Garment Localization & Segmentation]
-    C --> D[Garment Part Detection]
-    D --> E[Fabric Recognition]
-    E --> F[Fabric-to-Fiber Mapping]
-    F --> G[Fiber Sourcing]
-    G --> H[Yarn Sourcing]
-    H --> I[Fabric Sourcing]
-    I --> J[Garment Sourcing]
-    J --> K[Priority-Based Facility Selection]
-    K --> L[Sourcing Plan & Contact Details]
-```
 
+    A["Garment Image"]
+
+    subgraph P1["Part 1 - Garment Analysis & Fabric Recognition"]
+        B["Garment & Audience<br/>Detection"]
+        C["Garment Localization<br/>& Segmentation"]
+        D["Garment Part<br/>Detection"]
+        E["Fabric Recognition"]
+        F["Fabric-to-Fiber<br/>Mapping"]
+
+        B --> C --> D --> E --> F
+    end
+
+    subgraph P2["Part 2 - Supply Chain Intelligence"]
+        G["Fiber Sourcing"]
+        H["Yarn Sourcing"]
+        I["Fabric Sourcing"]
+        J["Garment Sourcing"]
+        K["Priority-Based Facility<br/>Selection & Contact"]
+
+        G --> H --> I --> J --> K
+    end
+
+    A --> B
+    F --> G
+    K --> L["Bill of Materials<br/>& Sourcing Plan"]
+
+    classDef vision fill:#DBEAFE,stroke:#2563EB,color:#1E3A5F
+    classDef sourcing fill:#D1FAE5,stroke:#059669,color:#064E3B
+    classDef inputOutput fill:#173B59,stroke:#173B59,color:#FFFFFF
+
+    class B,C,D,E,F vision
+    class G,H,I,J,K sourcing
+    class A,L inputOutput
+```
 ## Technologies & Methodologies
 
 ### Artificial Intelligence & Computer Vision
