@@ -1,2 +1,135 @@
-# AI-Powered-Textile-Intelligence
-An AI-powered textile intelligence system that analyzes garment images, identifies garment types and target audiences, extracts garment components, predicts fabric types and possible fiber compositions, and identifies compatible sourcing facilities across the four textile supply chain tiers, from fibers to finished garments.
+# AI-Powered Textile Intelligence
+
+An end-to-end AI-powered solution that transforms garment images into 
+material insights and intelligent textile sourcing plans.
+
+The system combines Computer Vision, Deep Learning, Material Intelligence, 
+and Supply Chain Analytics to support textile production planning.
+
+## Project Demonstration
+
+[Watch the Project Demo](./AI_Powered_Textile_Intelligence_Demo.mp4)
+
+## Project Overview
+
+The project consists of two interconnected modules:
+
+- Garment Analysis & Fabric Recognition
+- Supply Chain Intelligence
+
+The objective is to bridge the gap between visual garment analysis 
+and data-driven textile sourcing, from a garment image to potential 
+suppliers across the textile value chain.
+
+## Part 1 — Garment Analysis & Fabric Recognition
+
+### 1. Garment & Audience Detection
+Automatically identifies the garment type and its intended target 
+audience: women, men, children, or babies.
+
+### 2. Garment Localization & Segmentation
+Locates and isolates the target garment from the original image, 
+removing irrelevant background information.
+
+### 3. Garment Part Detection
+Detects specific garment components, such as sleeves, cuffs, 
+necklines, and pockets, that may contain different fabric types.
+
+### 4. Fabric Recognition
+Identifies main and secondary fabrics through texture analysis, 
+vision-language models, trained classifiers, and multi-model 
+prediction fusion.
+
+### 5. Fabric-to-Fiber Mapping
+Maps identified fabric types to potential raw materials and fiber 
+compositions to support material planning.
+
+## Part 2 — Supply Chain Intelligence
+
+### 1. Fiber Sourcing
+Identifies potential fiber suppliers based on material requirements.
+
+### 2. Yarn Sourcing
+Matches fiber compositions with compatible yarn production facilities.
+
+### 3. Fabric Sourcing
+Identifies potential fabric manufacturers based on fabric types 
+and material compositions.
+
+### 4. Garment Sourcing
+Identifies garment manufacturing facilities based on product 
+categories and material requirements.
+
+### 5. Priority-Based Facility Selection & Contact
+Allows the selection of potential facilities according to sourcing 
+priorities, including country and material composition, with access 
+to available contact information.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Garment Image] --> B[Garment & Audience Detection]
+    B --> C[Garment Localization & Segmentation]
+    C --> D[Garment Part Detection]
+    D --> E[Fabric Recognition]
+    E --> F[Fabric-to-Fiber Mapping]
+    F --> G[Fiber Sourcing]
+    G --> H[Yarn Sourcing]
+    H --> I[Fabric Sourcing]
+    I --> J[Garment Sourcing]
+    J --> K[Priority-Based Facility Selection]
+    K --> L[Sourcing Plan & Contact Details]
+```
+
+## Technologies & Methodologies
+
+### Artificial Intelligence & Computer Vision
+- Grounding DINO
+- Segment Anything Model 2 (SAM2)
+- RF-DETR
+- FashionSigLIP
+- Multi-Layer Perceptron (MLP)
+- LoRA Fine-tuning
+- Vision-Language Models
+- Multi-model Prediction Fusion
+
+### Data Science & Engineering
+- Python
+- PyTorch
+- Hugging Face Transformers
+- Scikit-learn
+- Pandas
+- NumPy
+- Data Processing & ETL
+- Rule-Based Matching Algorithms
+
+### Supply Chain Intelligence
+- Textile Exchange Data
+- Material Composition Analysis
+- Multi-Tier Supplier Matching
+- Priority-Based Facility Selection
+
+## Key Capabilities
+
+- End-to-end garment image analysis.
+- Recognition of multiple fabrics within a single garment.
+- Mapping fabrics to potential fiber compositions.
+- Processing of over 414,000 textile product records.
+- Supplier identification across four textile supply chain tiers.
+- Data-driven support for textile production and sourcing planning.
+
+## Repository Scope
+
+This repository presents the project overview, system architecture, 
+technical approach, and demonstration video.
+
+The source code and underlying datasets are not publicly distributed.
+
+## Author
+
+Ikram Aharchi
+
+Data Scientist | Data Analyst
+
+[LinkedIn](https://www.linkedin.com/in/ikram-aharchi-680a23249/)
