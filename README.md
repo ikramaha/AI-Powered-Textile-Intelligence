@@ -8,7 +8,7 @@ and Supply Chain Analytics to support textile production planning.
 
 ## Project Demonstration
 
-[Watch the Project Demo](./AI_Powered_Textile_Intelligence_Demo.mp4)
+https://github.com/user-attachments/assets/1e0bbd4d-d871-4f1e-8780-b8129ac9e002
 
 ## Project Overview
 
